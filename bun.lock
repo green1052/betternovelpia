@@ -14,7 +14,7 @@
         "@preact/preset-vite": "^2.10.6",
         "@types/js-cookie": "^3.0.6",
         "vite": "^8.4.6",
-        "vite-plugin-monkey": "^9.0.0",
+        "vite-plugin-monkey": "^9.0.1",
       },
     },
   },
@@ -255,7 +255,7 @@
 
     "vite": ["vite@8.4.6", "", { "dependencies": { "lightningcss": "^1.33.0", "picomatch": "^4.0.7", "postcss": "^8.5.35", "rolldown": "~1.6.0", "tinyglobby": "^0.2.17" }, "optionalDependencies": { "fsevents": "~2.3.3", "napi-windows-process-start-time": "^0.1.0" }, "peerDependencies": { "@types/node": "^20.19.0 || >=22.12.0", "@vitejs/devtools": "^0.7.1 || ^0.8.0 || ^0.9.0", "esbuild": "^0.27.0 || ^0.28.0", "jiti": ">=1.21.0", "less": "^4.0.0", "sass": "^1.70.0", "sass-embedded": "^1.70.0", "stylus": ">=0.54.8", "sugarss": "^5.0.0", "terser": "^5.16.0", "tsx": "^4.8.1", "yaml": "^2.4.2" }, "optionalPeers": ["@types/node", "@vitejs/devtools", "esbuild", "jiti", "less", "sass", "sass-embedded", "stylus", "sugarss", "terser", "tsx", "yaml"], "bin": { "vite": "bin/vite.js" } }, "sha512-b1z0zEJbkB03Zew5iB1JBhEDjfukt/W8pSMyfe+nkXt6H5Etws8QMNrupnu2+sbvy8zwHmW7He47DrYXSgpdAw=="],
 
-    "vite-plugin-monkey": ["vite-plugin-monkey@9.0.0", "", { "dependencies": { "@csstools/css-tokenizer": "^4.0.3", "htmlparser2": "^12.0.0", "magic-string": "^0.30.21", "mrmime": "^2.0.1" }, "peerDependencies": { "vite": "^8.3.0" }, "optionalPeers": ["vite"] }, "sha512-Q7TSld59oN+Lc6Krx7yjBQTzDz9J2qvllvhNV/coZhMuRfwTlFkst5KW5f9NvtVNACTNBEX+fn/oJRfDiOrGEw=="],
+    "vite-plugin-monkey": ["vite-plugin-monkey@9.0.1", "", { "dependencies": { "@csstools/css-tokenizer": "^4.0.3", "htmlparser2": "^12.0.0", "magic-string": "^0.30.21", "mrmime": "^2.0.1" }, "peerDependencies": { "vite": "^8.3.0" }, "optionalPeers": ["vite"] }, "sha512-7LmIzYGyGzKlTgtRoJ1sQXDvtW/ipd1AOgQBs8pA9766r6130xCGaotXRrptPPq4IaAsILY3MHIh/C5EXWNVlQ=="],
 
     "vite-prerender-plugin": ["vite-prerender-plugin@0.5.13", "", { "dependencies": { "kolorist": "^1.8.0", "magic-string": "0.x >= 0.26.0", "node-html-parser": "^6.1.12", "simple-code-frame": "^1.3.0", "source-map": "^0.7.4", "stack-trace": "^1.0.0-pre2" }, "peerDependencies": { "vite": "5.x || 6.x || 7.x || 8.x" } }, "sha512-IKSpYkzDBsKAxa05naRbj7GvNVMSdww/Z/E89oO3xndz+gWnOBOKOAbEXv7qDhktY/j3vHgJmoV1pPzqU2tx9g=="],
 
